@@ -6,7 +6,7 @@ We will consider quantum channels that can be described by completely positive t
 4. Chi Matrix (`chi`)
 5. Stinespring dilation (`stine`)
 
-Refer to the document chreps.pdf for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
+Refer to the document [channelreps.pdf](https://github.com/paviudes/chflow/blob/master/docs/channelreps.pdf) for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
 
 `chrep <oldrep> <newrep>`.
 
