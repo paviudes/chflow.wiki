@@ -10,6 +10,6 @@ Refer to the document chreps.pdf for definitions of the above representations. I
 
 `chrep <oldrep> <newrep>`.
 
-
+![Screenshot of chflow interface with the chrep command line.](chflow/docs/chreps_screen.pdf)
 
 Check `man chrep` for details.
