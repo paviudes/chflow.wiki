@@ -1,4 +1,4 @@
-Quantum channels can be defined and recalled in `chflow`. There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in chandefs.pdf.
+Quantum channels can be defined and recalled in `chflow`. There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [channeldefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/channeldefs.pdf).
 
 | Name                    	| Description                                               	| Number of parameters 	|
 |-------------------------	|-----------------------------------------------------------	|----------------------	|
