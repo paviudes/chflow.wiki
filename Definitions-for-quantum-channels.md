@@ -3,4 +3,4 @@ Quantum channels can be defined and recalled in `chflow`. There are a number of 
 
 The `chan` command can be used to recall any of the predefined channels in the following way: `chan <name> <parameter values separated by commas>`.
 
-In addition to the 
+In addition to the predefined channels, it is also possible to 
