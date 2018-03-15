@@ -20,6 +20,28 @@ Quantum channels can be defined and recalled in `chflow`. There are a number of 
 
 The `chan` command can be used to recall any of the predefined channels in the following way: `chan <name> <parameter values separated by commas>`. A few examples are shown in the figure below.
 ![Predefined channels in chflow](https://github.com/paviudes/chflow/blob/master/docs/chandefs.jpg)
+
+`Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh `
+`>> chan rand 0.2,1`
+`Note: the current channel is in the "krauss" representation.`
+`>> chprint`
+`Krauss representation`
+`E_1`
+`[[ 0.862-0.284j  0.120+0.049j]`
+ `[-0.132+0.13j   0.855-0.064j]]`
+`E_2`
+`[[ 0.014-0.026j  0.121-0.084j]`
+ `[ 0.075-0.027j -0.183+0.052j]]`
+`E_3`
+`[[-0.231+0.055j -0.195+0.106j]`
+ `[-0.060+0.002j  0.170-0.153j]]`
+`E_4`
+`[[ 0.032+0.043j -0.193+0.219j]`
+ `[-0.239+0.125j -0.025-0.05j ]]`
+`xxxxxx`
+`>> `
+
+
 In addition to the predefined set of channels, it is also possible to define new quantum channels by specifying it in one of the representations. There are two formats to define a quantum channel.
 1. An explicit specification of the channel representation in numeric form. The associated description must be stored in a file (numpy formatted file: `.npy` or a text file) along with the representation being used. When unspecified, the default representation for quantum channels is the Pauli Liouville representation. The definition can then be recalled in `chflow` as: `chan <file name>` where file name must include its extension.
 2. A symbolic form of the channel representation, an array containing numbers as well as variables or python interpretable expressions of variables. In this case, the list of variables must be provided at first, in the same order as the list of parameters to be input while recalling the channel definition using `chan` (as in the figure above). Here again, the channel description must be contained in a text file, first specifying the variable symbols with the `vars` keyword, as: `vars <v1> <v2> <v3> ...` where `<v1>`, `<v2>`, ... must be replaced by variable symbols. The following lines should contain the array elements, each row spanning a new line and each column entry separated by a space. An example of a text file used to define a quantum channel that performs the Clifford operations S and H with probabilities p and q respectively (see Section 2 of channeldefs.pdf for details), in its process matrix representation is shown in the figure below.
