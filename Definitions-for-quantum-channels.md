@@ -24,26 +24,27 @@ There are a number of predefined quantum channels that can be recalled using the
 The `chan` command can be used to recall any of the predefined channels in the following way: `chan <name> <parameter values separated by commas>`. A few examples are shown in the figure below.
 ![Predefined channels in chflow](https://github.com/paviudes/chflow/blob/master/docs/chandefs.jpg)
 
-`Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh `
-`>> chan rand 0.2,1`
-`Note: the current channel is in the "krauss" representation.`
-`>> chprint`
-`Krauss representation`
-`E_1`
-`[[ 0.862-0.284j  0.120+0.049j]`
- `[-0.132+0.13j   0.855-0.064j]]`
-`E_2`
-`[[ 0.014-0.026j  0.121-0.084j]`
- `[ 0.075-0.027j -0.183+0.052j]]`
-`E_3`
-`[[-0.231+0.055j -0.195+0.106j]`
- `[-0.060+0.002j  0.170-0.153j]]`
-`E_4`
-`[[ 0.032+0.043j -0.193+0.219j]`
- `[-0.239+0.125j -0.025-0.05j ]]`
-`xxxxxx`
-`>> `
-
+```python
+Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
+>> chan rand 0.2,1
+Note: the current channel is in the "krauss" representation.
+>> chprint
+Krauss representation
+E_1
+[[ 0.862-0.284j  0.120+0.049j]
+ [-0.132+0.13j   0.855-0.064j]]
+E_2
+[[ 0.014-0.026j  0.121-0.084j]
+ [ 0.075-0.027j -0.183+0.052j]]
+E_3
+[[-0.231+0.055j -0.195+0.106j]
+ [-0.060+0.002j  0.170-0.153j]]
+E_4
+[[ 0.032+0.043j -0.193+0.219j]
+ [-0.239+0.125j -0.025-0.05j ]]
+xxxxxx
+>> 
+```
 ***
 ## User defined channels
 
