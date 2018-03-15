@@ -12,7 +12,7 @@ Quantum channels can be defined and recalled in `chflow`. There are a number of 
 | `dp`                      	| Depolarizing channel                                      	| 1                    	|
 | `pauli`                   	| Generic Pauli channel                                     	| 3                    	|
 | `rtx`,`rty`,`rtz`             	| Fixed angle rotations about X, Y and Z axis respectively  	| 1                    	|
-| `rtxpert`,`rtypert`,`rtzpert 	| Random angle rotations about X, Y and Z axis respectively 	| 1                    	|
+| `rtxpert`,`rtypert`,`rtzpert` 	| Random angle rotations about X, Y and Z axis respectively 	| 1                    	|
 | `rtnp`                    	| Rotations about a non-Pauli axis                          	| 3                    	|
 | `strtz`                   	| Stochastic rotation about Z-axis                          	| 2                    	|
 | `pl`                      	| Photon loss channel                                       	| 2                    	|
