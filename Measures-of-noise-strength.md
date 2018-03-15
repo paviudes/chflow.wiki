@@ -14,3 +14,8 @@ Several measures for noise strength have been defined in chflow. The below table
 | np1     	| L2 norm of the difference between the channel's Chi matrix and it's twirled approximation.                                                      	|
 | np2     	| Least fidelity between the channel's Choi matrix and any bell state.                                                                            	|
 | np4     	| Maximum "amount" of Pauli channel that can be subtracted from the input Pauli channel, such that what remains is still a valid quantum channel. 	|
+
+
+## Calibrate a quantum channel
+
+The metrics defined above can be evaluated on 
