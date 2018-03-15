@@ -1,4 +1,7 @@
-Quantum channels can be defined and recalled in `chflow`. There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [channeldefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/channeldefs.pdf).
+Quantum channels can be defined and recalled in `chflow`. 
+
+## Predefined channels
+There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [channeldefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/channeldefs.pdf).
 
 | Name                    	| Description                                               	| Number of parameters 	|
 |-------------------------	|-----------------------------------------------------------	|----------------------	|
@@ -41,6 +44,8 @@ The `chan` command can be used to recall any of the predefined channels in the f
 `xxxxxx`
 `>> `
 
+***
+## User defined channels
 
 In addition to the predefined set of channels, it is also possible to define new quantum channels by specifying it in one of the representations. There are two formats to define a quantum channel.
 1. An explicit specification of the channel representation in numeric form. The associated description must be stored in a file (numpy formatted file: `.npy` or a text file) along with the representation being used. When unspecified, the default representation for quantum channels is the Pauli Liouville representation. The definition can then be recalled in `chflow` as: `chan <file name>` where file name must include its extension.
