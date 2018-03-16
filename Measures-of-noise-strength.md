@@ -22,6 +22,8 @@ The metrics defined above can be evaluated on a set of quantum channels using th
 
 ![](https://github.com/paviudes/chflow/blob/master/docs/calib_ad.png)
 
-The `chcalib` command can be invoked on a set of channels defined by a name and a parameter range specified in the format: `<lower limit>,<upper limit>,<number of points>`. The noise metrics to be computed for every channel must also be specified. Multiple metric names can be provided separated by commas. If unspecified, the default metric is the infidelity (`infid`). For multiparamter channels, one can choose one (or two) of the noise parameters to analyze the change in the noise metrics with respect to the chosen parameter. If two parameters are chosen, the result is a 2D color plot. In summary, the usage of `chcalib` is: `chcalib <channel name> <noise range> [<metrics>] [<xcol>] [<ycol>]`.
+The `chcalib` command can be invoked on a set of channels defined by a name and a parameter range specified in the format: `<lower limit>,<upper limit>,<number of points>`. If the channel has multiple parameters, thier respective ranges must be separated by `;`. The noise metrics to be computed for every channel must also be specified. Multiple metric names can be provided separated by commas. If unspecified, the default metric is the infidelity (`infid`). For multiparamter channels, one can choose one (or two) of the noise parameters to analyze the change in the noise metrics with respect to the chosen parameter. If two parameters are chosen, the result is a 2D color plot. In summary, the usage of `chcalib` is:
+
+`chcalib <channel name> <noise range> [<metrics>] [<xcol>] [<ycol>]`.
 
 Note that the last three parameters are optional. When `chcalib` is invoked, the noise metric values for all the channels are also stored in a numpy formmated file in `temp/`. If metric values are already present for the channels in question, then they are not recomputed and simply read from this file.
