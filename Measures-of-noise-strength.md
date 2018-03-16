@@ -26,4 +26,4 @@ The `chcalib` command can be invoked on a set of channels defined by a name and 
 
 `chcalib <channel name> <noise range> [<metrics>] [<xcol>] [<ycol>]`.
 
-Note that the last three parameters are optional. When `chcalib` is invoked, the noise metric values for all the channels are also stored in a numpy formmated file in `temp/`. If metric values are already present for the channels in question, then they are not recomputed and simply read from this file.
+Note that the last three parameters are optional. When `chcalib` is invoked, the noise metric values for all the channels are also stored in a numpy formmated file in [chflow/temp/](https://github.com/paviudes/chflow). If metric values are already present for the channels in question, then they are not recomputed and simply read from this file.
