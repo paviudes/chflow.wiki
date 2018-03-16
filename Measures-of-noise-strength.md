@@ -18,6 +18,6 @@ Several measures for noise strength have been defined in chflow. The below table
 
 ## Calibrate a quantum channel
 
-The metrics defined above can be evaluated on a set of quantum channels, producing a plot as in the figure below (for the case of the Amplitude damping channel with various damping rates, cf. [here](https://github.com/paviudes/chflow/wiki/Definitions-for-quantum-channels)).
+The metrics defined above can be evaluated on a set of quantum channels using the `chcalib` command, producing a plot as in the figure below (for the case of the Amplitude damping channel with various damping rates, cf. [here](https://github.com/paviudes/chflow/wiki/Definitions-for-quantum-channels)).
 
-
+![](https://github.com/paviudes/chflow/blob/master/docs/calib_ad.png)
