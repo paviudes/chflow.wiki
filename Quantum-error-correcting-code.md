@@ -29,9 +29,9 @@ As an example, the stabilizer generators of the 5-qubit code are transformed to 
 0 0 1 1 0 0 1 0 0 1
 ```
 
-## Canonical basis for a stabilizer code
+In `chflow` the stabilizer generators of a n,k stabilizer code can be provided either as a a set of n-k strings of Pauli operators, each consisting of n characters in {`I`, `X`, `Y`, `Z`} or as a `(n-k) x 2n` binary matrix whose rows are the symplectic representations of the stabilizer generators (as in the above example). More examples of such binary matrices to define stabilizer codes can be found [here](http://www.codetables.de/TableIII.php).
 
-## Examples of error correcting codes
+## Canonical basis for a stabilizer code
 
 ## Complete description of a stabilizer code
 Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
