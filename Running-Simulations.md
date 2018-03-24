@@ -24,3 +24,11 @@
 | queue      	| Submission queue (Available options: see goo.gl/pTdqbV)          	| Yes      	| qwork                       	|
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on completion of the simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
+
+
+### Identifying a simulation record
+
+### Description of the physical noise model
+
+### Description of the error correcting code
+
