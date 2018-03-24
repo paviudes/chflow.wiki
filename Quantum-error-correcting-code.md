@@ -71,7 +71,12 @@ Z Z X I X
 X Z Z X I
 I X Z Z X
 ```
-The above file is available in `code/sample_5qc.txt`.
+The above file is available in `code/sample_5qc.txt`. Finally, this code can be loaded in `chflow` using the `qcode` command as below. Other useful commands concerning the loaded quantum code are
+1. `qcbasis` that prints the canonical basis for stabilizer, logical and pure error generators along with the commutation relations.
+2. `qcminw` that prepares a syndrome look up table for a minimum weight decoder.
+3. `qcprint` that prints all properties of a quantum code.
+```python
+```
 
 # Decoding stabilizer codes
 Hence any Pauli error (operator) **E** can be expressed as `E = T.L.S` where `T` is a pure error, `L` is a logical operator and `S` is a stabilizer. Furthermore, `T` is completely fixed by **s(E)**. Decoding is the process of determining a logical operator `L*` such that `E.L*` is a stabilizer. The optimal method of computing `L*` is known as _maximum likelihood decoding_ (sometimes, _soft decoding_) and a suboptimal (and often efficient) method is referred to as _minimum weight decoding_ or _hard decoding_. See [this article](https://arxiv.org/abs/1310.3235) for more details.
