@@ -59,7 +59,19 @@ Note: the last two commutation relations are not mandatory, however, it simplifi
 In order to derive the logical generators from those of the normalizer _N(S)_, we can use the symplectic gram schmidt orthogonalization procedure mentioned in [this work](https://arxiv.org/abs/0903.5256). The function `ComputeLogicals(...)` in `src/define/qcode.py` achieves this purpose. It only remains to determine the pure error generators which can be realized from the observation that the i-th pure error commutes with all but the i-th stabilizer generator. Hence is lies in the normalizer of the set of logical operators and stabilizer generators except for the i-th one. We can reuse the algorithms for computing _N(S)_ to arrive at the pure error generators. For more details, see the function `ComputePureErrors(...)` in `src/define/qcode.py`.
 
 ## Complete description of a stabilizer code
-Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
+Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/. Any lines in the file that begin with `#` are ignored when read by `chflow`. Any information about the code is provided in a new line that follows a keyword in the same or the previous line. The keywords should be one of {`name`, `nkd`, `stabgens`, `loggens`, `puregens`}. The string in the new line following `"name"` must contain information about `n`, `k`, and `d` for the quantum code. If the real value of `d` is not known, it can be set to `1`. The format of this line is: `nkd` `<value of n>`,`<value of k>`,`<value of d>`. The stabilizer generators must be provided in the n-k lines following a line with the keyword `stabgens`. These lines can either contain the stabilizer generators as Pauli strings or symplectic vectors. Optionally, if one wishes to specify the generators for the logical operators and/or the pure errors (and hence the complete canonical basis for the stabilizer code), these must be formatted in the same manner as the stabilizer generators and follow the lines containing the keywords `loggens` and `puregens` respectively. The following is an example to define the 5-qubit code.
+
+```text
+# This file defines the Steane [[5,1,3]] code, in http://www.codetables.de/QECC.php?q=4&n=5&k=1.
+name
+FiveQubit 5,1,3
+stabilizer
+Z X I X Z
+Z Z X I X
+X Z Z X I
+I X Z Z X
+```
+The above file is available in `code/sample_5qc.txt`.
 
 # Decoding stabilizer codes
 Hence any Pauli error (operator) **E** can be expressed as `E = T.L.S` where `T` is a pure error, `L` is a logical operator and `S` is a stabilizer. Furthermore, `T` is completely fixed by **s(E)**. Decoding is the process of determining a logical operator `L*` such that `E.L*` is a stabilizer. The optimal method of computing `L*` is known as _maximum likelihood decoding_ (sometimes, _soft decoding_) and a suboptimal (and often efficient) method is referred to as _minimum weight decoding_ or _hard decoding_. See [this article](https://arxiv.org/abs/1310.3235) for more details.
