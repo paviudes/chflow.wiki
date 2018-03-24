@@ -46,8 +46,15 @@ With that said, it is easy to see that the syndrome cannot uniquely specify an e
 
 In order to compute the generators of _N(S)_ given the generators of S, one must make use of two facts. First, every element in _N(S)_ commutes with every element of S. Second, when two Pauli operators `A` and `B` commute, their corresponding symplectic vectors **u** and **v** are orthogonal with respect to the symplectic inner product (defined in the section above). Consequently, the element of _N(S)_ can be derived by computing the null space of the `(n-k) x 2n` binary matrix containing the symplectic representation of the stabilizer generators, over the symplectic inner product. The function `NullSpace(mat)` in `src/define/qcode.py` achieves this purpose.
 
-Let us investigate the structure of _N(S)_. Clearly, it contains S. Furthermore elements `N_1` and `N_2` of _N(S)\S_ that are related by a stabilizer, i.e, `N_1 = N_2 . S` act identically on all the encoded states. Hence, the quotient group _N(S)/S_ describes the set of distinct non-trivial transformations on the encoded states. Representatives of the cosets in _N(S)/S_ are called _logical operators_. Their name comes from the fact that they can be used to perform logical operations within the encoded subspace of the stabilizer code, such as logical gates. The cosets together must describe any Pauli operation on the encoded space, i.e, they must be isomorphic to the set of k-qubit Pauli operators. Consequently, their generators are denoted by {\bar{X}}
-
+Let us investigate the structure of _N(S)_. Clearly, it contains S. Furthermore elements `N_1` and `N_2` of _N(S)\S_ that are related by a stabilizer, i.e, `N_1 = N_2 . S` act identically on all the encoded states. Hence, the quotient group _N(S)/S_ describes the set of distinct non-trivial transformations on the encoded states. Representatives of the cosets in _N(S)/S_ are called _logical operators_. Their name comes from the fact that they can be used to perform logical operations within the encoded subspace of the stabilizer code, such as logical gates. The cosets together must describe any Pauli operation on the encoded space, i.e, they must be isomorphic to the set of k-qubit Pauli operators. Consequently, their generators are denoted by {\bar{X}_{i}, \bar{Z}_{i}}^{k}_{i = 1} with the following commutation relations.
+```python
+{\bar{X}_{i}, \bar{Z}_{i}} = 0 for all 1 <= i <= k
+[\bar{X}_{i}, S_{j}] = 0 for all 1 <= i <= k, 1 <= j <= n - k.
+[\bar{Z}_{i}, S_{j}] = 0 for all 1 <= i <= k, 1 <= j <= n - k.
+[\bar{X}_{i}, T_{j}] = 0 for all 1 <= i <= k, 1 <= j <= n - k.
+[\bar{Z}_{i}, T_{j}] = 0 for all 1 <= i <= k, 1 <= j <= n - k.
+```python
+Note: the last two commutation relations are not mandatory, however, it simplifies a lot of calculations.
 
 ## Complete description of a stabilizer code
 Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
