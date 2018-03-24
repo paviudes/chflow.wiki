@@ -34,9 +34,17 @@ In `chflow` the stabilizer generators of a n,k stabilizer code can be provided e
 ## Canonical basis for a stabilizer code
 The stabilizer group can be used to define subgroups of the Pauli group whose relevance is more apparent in the context of quantum error correction. In addition to specifying the code space, the stabilizer generators are useful in determining whether any given n-qubit state is in the code space or not. This condition is true if and only if the measurement of every stabilizer generator on the corresponding state results in +1. Hence, errors can be detected by measuring the stabilizer generators. The list of all measurement outcomes from the n-k stabilizer generators can be mapped to an binary sequence **s** whose i-th bit is 1 if and only if the corresponding measurement outcome is -1 and 0 otherwise. **s** is known as the syndrome. Note that if an error E affects the encoded state, the corresponding syndrome, **s(E)** has a its i-th bit set to 1 if and only if the i-th stabilizer generator anti commutes with E, i.e, {S_i, E} = 0. Hence, the syndrome gives us non-trivial information on the error.
 
+The best one can deduce from the syndrome **s(E)** about E is that it must be of the form `E = T.N` where `N` commutes with every stabilizer generator and `T` anti commutes with only those that are indicated in **s(E)**. We can formulate a systematic procedure of constructing `T` using operators in {`T_1`, `T_2`, ..., `T_(n-k)`} which satisfy the following commutation relations.
+```python
+[T_i, T_j] = 0 for all 1 <= i, j <= n-k.
+[T_i, S_j] = 0 for all 1 <= i, j <= n-k such that i != j.
+{T_i, S_j} = 0 for all 1 <= i, j <= n-k such that i != j.
+```
+
 With that said, it is easy to see that the syndrome cannot uniquely specify an error. Consider an operator that commutes with all the stabilizer generators (and hence the entire stabilizer group) but is not a stabilizer. Mathematically, such operators belong to the set _N(S)\S_ where _N(S)_ is the normalizer of the stabilizer subgroup in the Pauli group. Errors in this set cannot be detected, however, they affect the encoded states in a non-trivial manner. The smallest weight of an element in this set is the distance of the stabilizer code.
 
-In order to compute the generators of _N(S)_ given the generators of S, one must make use of two facts. First, every element in _N(S)_ commutes with every element of S. Second, when two Pauli operators `A` and `B` commute, their corresponding symplectic vectors **u** and **v** are orthogonal with respect to the symplectic inner product (defined in the section above). Consequently, the element of _N(S)_ can be derived by computing the null space of the `(n-k) x 2n` binary matrix containing the symplectic representation of the stabilizer generators, over the symplectic inner product. 
+In order to compute the generators of _N(S)_ given the generators of S, one must make use of two facts. First, every element in _N(S)_ commutes with every element of S. Second, when two Pauli operators `A` and `B` commute, their corresponding symplectic vectors **u** and **v** are orthogonal with respect to the symplectic inner product (defined in the section above). Consequently, the element of _N(S)_ can be derived by computing the null space of the `(n-k) x 2n` binary matrix containing the symplectic representation of the stabilizer generators, over the symplectic inner product. The function `NullSpace(mat)` in `src/define/qcode.py` achieves this purpose.
+
 
 
 These operators are called logical operators and their name comes from the fact that they can be used to perform logical operators within the encoded subspace of the stabilizer code, such as logical gates. 
