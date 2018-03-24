@@ -77,7 +77,7 @@ The above file is available in `code/sample_5qc.txt`. Finally, this code can be 
 3. `qcprint` that prints all properties of a quantum code.
 ```python
 poulingroup@Andrew-Ferriss-iMac:chflow$./chflow.sh 
->> qcode FiveQubit
+>> qcode sample_5qc
 >> qcbasis
 
 N = 5, K = 1
