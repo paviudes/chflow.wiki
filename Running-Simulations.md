@@ -1,26 +1,26 @@
 # Parameters for a simulation
 
-| keyword    	| description                                                      	|
-|------------	|------------------------------------------------------------------	|
-| timestamp  	| Time stamp                                                       	|
-| ecc        	| Quantum error correcting code                                    	|
-| channel    	| Physical noise channel                                           	|
-| repr       	| Representation of the quantum channel                            	|
-| noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	|
-| scale      	| Scale of the noise range.                                        	|
-| samples    	| Number of samples of the physical noise model.                   	|
-| scheduler  	| Schedule of simulating different input parameters.               	|
-| current    	| Index of the node.                                               	|
-| decoder    	| Type of decoding strategy to be used.                            	|
-| frame      	| Logical frame for error correction                               	|
-| levels     	| Number of concatenation levels                                   	|
-| stats      	| Number of syndromes to be sampled at top level                   	|
-| importance 	| Importance sampling methods for gathering syndrome samples.      	|
-| metrics    	| Metrics to be computed on the logical channels.                  	|
-| cores      	| Load distribution on cores                                       	|
-| host       	| Name of the host computer                                        	|
-| job        	| Simulation batch name.                                           	|
-| wall       	| Maximum wall time for the simulation.                            	|
-| queue      	| Submission queue (Available options: see goo.gl/pTdqbV)          	|
-| outdir     	| Output directory                                                 	|
-| email      	| Email address for notifications on completion of the simulation. 	|
+| keyword    	| description                                                      	| Optional 	| Default                     	|
+|------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
+| timestamp  	| Time stamp                                                       	| No       	|                             	|
+| ecc        	| Quantum error correcting code                                    	| No       	|                             	|
+| channel    	| Physical noise channel                                           	| No       	|                             	|
+| repr       	| Representation of the quantum channel                            	| Yes      	| process                     	|
+| noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| No       	|                             	|
+| scale      	| Scale of the noise range.                                        	| Yes      	| 1                           	|
+| samples    	| Number of samples of the physical noise model.                   	| Yes      	| 1                           	|
+| scheduler  	| Schedule of simulating different input parameters.               	| No       	|                             	|
+| current    	| Index of the node.                                               	|          	|                             	|
+| decoder    	| Type of decoding strategy to be used.                            	| Yes      	| 0                           	|
+| frame      	| Logical frame for error correction                               	| Yes      	| P                           	|
+| levels     	| Number of concatenation levels                                   	| No       	|                             	|
+| stats      	| Number of syndromes to be sampled at top level                   	| Yes      	| 1000                        	|
+| importance 	| Importance sampling methods for gathering syndrome samples.      	| Yes      	| N                           	|
+| metrics    	| Metrics to be computed on the logical channels.                  	| Yes      	| fidelity                    	|
+| cores      	| Load distribution on cores                                       	| Yes      	| 1,1                         	|
+| host       	| Name of the host computer                                        	| Yes      	| local                       	|
+| job        	| Simulation batch name.                                           	| Yes      	| noname                      	|
+| wall       	| Maximum wall time for the simulation.                            	| No       	|                             	|
+| queue      	| Submission queue (Available options: see goo.gl/pTdqbV)          	| Yes      	| qwork                       	|
+| outdir     	| Output directory                                                 	| No       	|                             	|
+| email      	| Email address for notifications on completion of the simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
