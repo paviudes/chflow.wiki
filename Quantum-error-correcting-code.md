@@ -58,7 +58,10 @@ Note: the last two commutation relations are not mandatory, however, it simplifi
 
 In order to derive the logical generators from those of the normalizer _N(S)_, we can use the symplectic gram schmidt orthogonalization procedure mentioned in [this work](https://arxiv.org/abs/0903.5256). The function `ComputeLogicals(...)` in `src/define/qcode.py` achieves this purpose. It only remains to determine the pure error generators which can be realized from the observation that the i-th pure error commutes with all but the i-th stabilizer generator. Hence is lies in the normalizer of the set of logical operators and stabilizer generators except for the i-th one. We can reuse the algorithms for computing _N(S)_ to arrive at the pure error generators. For more details, see the function `ComputePureErrors(...)` in `src/define/qcode.py`.
 
-## Decoding stabilizer codes
+## Complete description of a stabilizer code
+Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
+
+# Decoding stabilizer codes
 Hence any Pauli error (operator) **E** can be expressed as `E = T.L.S` where `T` is a pure error, `L` is a logical operator and `S` is a stabilizer. Furthermore, `T` is completely fixed by **s(E)**. Decoding is the process of determining a logical operator `L*` such that `E.L*` is a stabilizer. The optimal method of computing `L*` is known as _maximum likelihood decoding_ (sometimes, _soft decoding_) and a suboptimal (and often efficient) method is referred to as _minimum weight decoding_ or _hard decoding_. See [this article](https://arxiv.org/abs/1310.3235) for more details.
 
 The essence of maximum likelihood decoding is to identify `L*` with the most likely coset of errors. That is, to compute a logical operator `L*` whose _probability_ `P(L*)`, given by the sum of probabilities of all errors `P(L*) = \sum_{S}P(T.L*.S)` over all stabilizers, is the maximum amongst other logical operators. The assignment of probability to an error is provided by the description of the underlying physical noise model.
@@ -66,6 +69,3 @@ The essence of maximum likelihood decoding is to identify `L*` with the most lik
 On the other hand, minimum weight decoding attempts to compute the element `N*` of _N(S)_ such that `E = T.N*` has the largest probability. There is indeed a conceptual difference between the two strategies that is discussed at length in [this article](https://arxiv.org/abs/1310.3235). Often, the most probable error also happens to be the one with the least weight, hence the name minimum weight decoding. Notice that for this decoder, the list of `N*` for every syndrome can be precomputed. This list is often called a _look up table_. In `chflow` this lookup table can be computed using the `qcminw` command.
 
 In a simulation of quantum error correction, the type of decoder to be used can be selected by setting the `decoder` flag appropriately in the submission input file. The value `0` to `decoder` applies a soft decoder and `1` applies a hard decoder. 
-
-## Complete description of a stabilizer code
-Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
