@@ -71,13 +71,13 @@ Z Z X I X
 X Z Z X I
 I X Z Z X
 ```
-The above file is available in `code/sample_5qc.txt`. Finally, this code can be loaded in `chflow` using the `qcode` command as below. Other useful commands concerning the loaded quantum code are
+The above file is available in `code/5qc.txt`. Finally, this code can be loaded in `chflow` using the `qcode` command as below. Other useful commands concerning the loaded quantum code are
 1. `qcbasis` that prints the canonical basis for stabilizer, logical and pure error generators along with the commutation relations.
 2. `qcminw` that prepares a syndrome look up table for a minimum weight decoder.
 3. `qcprint` that prints all properties of a quantum code.
 ```python
 poulingroup@Andrew-Ferriss-iMac:chflow$./chflow.sh 
->> qcode sample_5qc
+>> qcode 5qc
 >> qcbasis
 
 N = 5, K = 1
