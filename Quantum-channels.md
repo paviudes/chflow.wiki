@@ -1,5 +1,5 @@
+# Defining a quantum channel
 Quantum channels can be defined and recalled in `chflow`. 
-
 ## Predefined channels
 There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [channeldefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/channeldefs.pdf).
 
@@ -53,3 +53,57 @@ In addition to the predefined set of channels, it is also possible to define new
 2. A symbolic form of the channel representation, an array containing numbers as well as variables or python interpretable expressions of variables. In this case, the list of variables must be provided at first, in the same order as the list of parameters to be input while recalling the channel definition using `chan` (as in the figure above). Here again, the channel description must be contained in a text file, first specifying the variable symbols with the `vars` keyword, as: `vars <v1> <v2> <v3> ...` where `<v1>`, `<v2>`, ... must be replaced by variable symbols. The following lines should contain the array elements, each row spanning a new line and each column entry separated by a space. An example of a text file used to define a quantum channel that performs the Clifford operations S and H with probabilities p and q respectively (see Section 2 of channeldefs.pdf for details), in its process matrix representation is shown in the figure below.
 ![The above file can also be found in examples/stoqHS.txt](https://github.com/paviudes/chflow/blob/master/docs/filechandef.jpg)
 The above file can also be found in [examples/stoqHS.txt](https://github.com/paviudes/chflow/blob/master/examples/stoqHS.txt) Finally, the above quantum channel can be recalled in `chflow` by: `chan ./../examples/stoqHS.txt 0.1,0.3`.
+
+# Representations for quantum channels
+We will consider quantum channels that can be described by completely positive trace preserving (CPTP) maps. A single qubit CPTP map can be represented in one of the following representations.
+1. Krauss representation (`krauss`)
+2. Choi matrix (`choi`)
+3. Pauli Liouville matrix (`process`)
+4. Chi Matrix (`chi`)
+5. Stinespring dilation (`stine`)
+
+Refer to the document [channelreps.pdf](https://github.com/paviudes/chflow/blob/master/docs/channelreps.pdf) for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
+
+`chrep <oldrep> <newrep>`.
+
+![Screenshot of chflow interface with the chrep command line.](https://github.com/paviudes/chflow/blob/master/docs/chreps_screen.jpg)
+
+```python
+Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
+>> chan rand 0.2,1
+Note: the current channel is in the "krauss" representation.
+>> man chrep
+	"chrep"
+	Description: Convert from its current representation to another form.
+	Usage
+	chrep s1(string)
+	where s1 must be one of "krauss", "choi", "chi", "process", "stine".
+xxxxxx
+>> chrep choi
+>> chprint
+Choi representation
+[[ 0.398+0.j     0.130-0.049j -0.172-0.006j  0.342-0.108j]
+ [ 0.130+0.049j  0.085+0.j    -0.059-0.025j  0.156+0.004j]
+ [-0.172+0.006j -0.059+0.025j  0.102+0.j    -0.130+0.049j]
+ [ 0.342+0.108j  0.156-0.004j -0.130-0.049j  0.415+0.j   ]]
+xxxxxx
+>> chrep process
+>> chprint
+Pauli Liouville representation
+[[ 1.0 -0.0327  0.00258 -0.0337]
+ [-1.67e-16  0.565  0.266  0.521]
+ [ 5.55e-17 -0.165  0.803 -0.194]
+ [ 5.55e-17 -0.655  0.0206  0.627]]
+xxxxxx
+>> chrep chi
+>> chprint
+Chi representation
+[[ 0.749+0.0j -0.00818+0.0537j  0.000645+0.294j -0.00842-0.108j]
+ [-0.00818-0.0537j  0.034+0.0j  0.0253-0.00842j -0.0335-0.000645j]
+ [ 0.000645-0.294j  0.0253+0.00842j  0.153+0.0j -0.0435-0.00818j]
+ [-0.00842+0.108j -0.0335+0.000645j -0.0435+0.00818j  0.0647+0.0j]]
+xxxxxx
+>> 
+```
+
+Check `man chrep` for details.
