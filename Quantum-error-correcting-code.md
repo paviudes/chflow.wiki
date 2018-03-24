@@ -1,0 +1,3 @@
+This page describes how to specify a quantum error correcting code in `chflow` and perform some basic operations on them.
+## Defining a quantum error correcting code
+The types of quantum error correcting codes that can be handled by `chflow` include any stabilizer code. A stabilizer code is a (+1) eigenspace of a commuting set of Pauli operators, that form an abelian subgroup of the Pauli group called the _stabilizer group_. Hence, in order to specify the code, it suffices to specify a generating set for the associated 
