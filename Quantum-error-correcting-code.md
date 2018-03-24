@@ -19,7 +19,7 @@ X -> 10
 Y -> 11
 Z -> 01
 ```
-A n-qubit Pauli operator P (or tensor product of n Pauli matrices) is represented by a binary sequence *uv* where *u* and *v* are sequences of n bits. This is done in two steps. First, P is expressed in the form `A.B` where `A` and `B` are n-qubit Pauli operators such that `A` is a tensor product of Pauli operators in `{I,X}` and `B` is a tensor product of Pauli operators in `{I,Z}`. Then, *u* is derived from `A` by setting the i-th bit of *u* to 1 whenever the i-th qubit of `A` is acted by a `Z` and 0 otherwise. Likewise, the i-th bit of *v* is set to 1 if and only if the i-th qubit of `A` is acted by the Pauli operator `X`.
+A n-qubit Pauli operator P (or tensor product of n Pauli matrices) is represented by a binary sequence *uv* where *u* and *v* are sequences of n bits. This is done in two steps. First, P is expressed in the form `A.B` where `A` and `B` are n-qubit Pauli operators such that `A` is a tensor product of Pauli operators in `{I,X}` and `B` is a tensor product of Pauli operators in `{I,Z}`. Then, **u** is derived from `A` by setting the i-th bit of **u** to 1 whenever the i-th qubit of `A` is acted by a `Z` and 0 otherwise. Likewise, the i-th bit of **v** is set to 1 if and only if the i-th qubit of `A` is acted by the Pauli operator `X`.
 
 As an example, the stabilizer generators of the 5-qubit code are transformed to the rows of the following binary matrix.
 ```latex
