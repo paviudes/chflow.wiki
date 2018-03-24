@@ -63,6 +63,7 @@ The essence of maximum likelihood decoding is to identify `L*` with the most lik
 
 On the other hand, minimum weight decoding attempts to compute the element `N*` of _N(S)_ such that `E = T.N*` has the largest probability. There is indeed a conceptual difference between the two strategies that is discussed at length in [this article](https://arxiv.org/abs/1310.3235). Often, the most probable error also happens to be the one with the least weight, hence the name minimum weight decoding. Notice that for this decoder, the list of `N*` for every syndrome can be precomputed. This list is often called a _look up table_. In `chflow` this lookup table can be computed using the `qcminw` command.
 
+In a simulation of quantum error correction, the type of decoder to be used can be selected by setting the `decoder` flag appropriately in the submission input file. The value `0` to `decoder` applies a soft decoder and `1` applies a hard decoder. 
 
 ## Complete description of a stabilizer code
 Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
