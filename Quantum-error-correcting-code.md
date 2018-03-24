@@ -1,15 +1,37 @@
 This page describes how to specify a quantum error correcting code in `chflow` and perform some basic operations on them.
-## Defining a quantum error correcting code
+# Defining a quantum error correcting code
 The types of quantum error correcting codes that can be handled by `chflow` include any [stabilizer code](https://arxiv.org/abs/quant-ph/9705052). A stabilizer code is a (+1) eigenspace of a commuting set of Pauli operators, that form an abelian subgroup of the Pauli group called the _stabilizer group_. Hence, in order to specify the code, it suffices to specify a generating set for the associated stabilizer group, viz a viz the stabilizer generators. Besides, one can provide a name for the code, by which it can be recalled in future in the `chflow` interface. A stabilizer code described by n-k mutually commuting n-qubit stabilizer generators, describes a k-dimensional subspace of the Hilbert space, thereby encoding k-logical qubits. The values of n and k must also be specified while describing the code. In addition to these parameters, one can choose (or not) to specify the distance of the stabilizer code, see [here](https://arxiv.org/abs/quant-ph/9705052) for details.
 
 ### Representations for stabilizer generators
 A list of stabilizer generators can be specified in two ways. One, as a string of Pauli operator symbols with `I`, `X`, `Y`, `Z` denoting the respective [Pauli matrices](https://en.wikipedia.org/wiki/Pauli_matrices). By a string of Pauli symbols, we mean the tensor product of the corresponding Pauli matrices. Below is a set of 4 stabilizer generators that whose eigenspace encodes one logical qubit.
-`X Z I Z X`
-`X X Z I Z`
-`Z X X Z I`
-`I Z X X Z`
+```python
+X Z I Z X
+X X Z I Z
+Z X X Z I
+I Z X X Z
+```
 The resulting stabilizer code is commonly known as the [_5 qubit code_](https://arxiv.org/abs/quant-ph/9602019).
 
-### Examples of error correcting codes
+Another popular representation of stabilizer generators comes from the mapping from Pauli matrices to binary sequences of two bits, known as the [symplectic representation](https://en.wikipedia.org/wiki/Stabilizer_code#Relation_between_Pauli_group_and_binary_vectors). In `chflow` a stabilizer generator can be specified in terms of its symplectic representation with the following encoding.
+```latex
+I -> 00
+X -> 10
+Y -> 11
+Z -> 01
+```
+A n-qubit Pauli operator P (or tensor product of n Pauli matrices) is represented by a binary sequence *uv* where *u* and *v* are sequences of n bits. This is done in two steps. First, P is expressed in the form `A.B` where `A` and `B` are n-qubit Pauli operators such that `A` is a tensor product of Pauli operators in `{I,X}` and `B` is a tensor product of Pauli operators in `{I,Z}`. Then, *u* is derived from `A` by setting the i-th bit of *u* to 1 whenever the i-th qubit of `A` is acted by a `Z` and 0 otherwise. Likewise, the i-th bit of *v* is set to 1 if and only if the i-th qubit of `A` is acted by the Pauli operator `X`.
 
+As an example, the stabilizer generators of the 5-qubit code are transformed to the rows of the following binary matrix.
+```latex
+1 0 0 0 1 0 1 0 1 0
+1 1 0 0 0 0 0 1 0 1
+0 1 1 0 0 1 0 0 1 0
+0 0 1 1 0 0 1 0 0 1
+```
+
+## Canonical basis for a stabilizer code
+
+## Examples of error correcting codes
+
+## Complete description of a stabilizer code
 Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
