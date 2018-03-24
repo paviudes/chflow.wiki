@@ -57,6 +57,7 @@ Let us investigate the structure of _N(S)_. Clearly, it contains S. Furthermore 
 Note: the last two commutation relations are not mandatory, however, it simplifies a lot of calculations.
 
 
+## Decoding stabilizer codes
 Hence any Pauli error (operator) **E** can be expressed as `E = T.L.S` where `T` is a pure error, `L` is a logical operator and `S` is a stabilizer. Furthermore, `T` is completely fixed by **s(E)**. Decoding is the process of determining a logical operator `L*` such that `E.L*` is a stabilizer. The optimal method of computing `L*` is known as _maximum likelihood decoding_ (sometimes, _soft decoding_) and a suboptimal (and often efficient) method is referred to as _minimum weight decoding_ or _hard decoding_. See [this article](https://arxiv.org/abs/1310.3235) for more details.
 
 The essence of maximum likelihood decoding is to identify `L*` with the most likely coset of errors. That is, to compute a logical operator `L*` whose _probability_ `P(L*)`, given by the sum of probabilities of all errors `P(L*) = \sum_{S}P(T.L*.S)` over all stabilizers, is the maximum amongst other logical operators. The assignment of probability to an error is provided by the description of the underlying physical noise model.
