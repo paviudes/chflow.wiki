@@ -56,7 +56,13 @@ Let us investigate the structure of _N(S)_. Clearly, it contains S. Furthermore 
 ```
 Note: the last two commutation relations are not mandatory, however, it simplifies a lot of calculations.
 
+
 Hence any Pauli error (operator) **E** can be expressed as `E = T.L.S` where `T` is a pure error, `L` is a logical operator and `S` is a stabilizer. Furthermore, `T` is completely fixed by **s(E)**. Decoding is the process of determining a logical operator `L*` such that `E.L*` is a stabilizer. The optimal method of computing `L*` is known as _maximum likelihood decoding_ (sometimes, _soft decoding_) and a suboptimal (and often efficient) method is referred to as _minimum weight decoding_ or _hard decoding_. See [this article](https://arxiv.org/abs/1310.3235) for more details.
+
+The essence of maximum likelihood decoding is to identify `L*` with the most likely coset of errors. That is, to compute a logical operator `L*` whose _probability_ `P(L*)`, given by the sum of probabilities of all errors `P(L*) = \sum_{S}P(T.L*.S)` over all stabilizers, is the maximum amongst other logical operators. The assignment of probability to an error is provided by the description of the underlying physical noise model.
+
+On the other hand, minimum weight decoding attempts to compute the element `N*` of _N(S)_ such that `E = T.N*` has the largest probability. There is indeed a conceptual difference between the two strategies that is discussed at length in [this article](https://arxiv.org/abs/1310.3235). Often, the most probable error also happens to be the one with the least weight, hence the name minimum weight decoding. Notice that for this decoder, the list of `N*` for every syndrome can be precomputed. This list is often called a _look up table_. In `chflow` this lookup table can be computed using the `qcminw` command.
+
 
 ## Complete description of a stabilizer code
 Hence, the complete definition of a stabilizer code should be provided in the form of a text file that is placed in codes/
