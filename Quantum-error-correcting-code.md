@@ -76,6 +76,71 @@ The above file is available in `code/sample_5qc.txt`. Finally, this code can be 
 2. `qcminw` that prepares a syndrome look up table for a minimum weight decoder.
 3. `qcprint` that prints all properties of a quantum code.
 ```python
+poulingroup@Andrew-Ferriss-iMac:chflow$./chflow.sh 
+>> qcode FiveQubit
+>> qcbasis
+
+N = 5, K = 1
+Stabilizer generators Z Z X I X           
+                     Y I Y X X           
+                     Y X X Y I           
+                     Z X I X Z           
+Logical generators   X X X X X           
+                     Z I X X I           
+Pure error generators I X I I I           
+                     I I X I I           
+                     I I I X I           
+                     I I I I X           
+Commutation relations
+              S_0     S_1     S_2     S_3     L_0     L_1     T_0     T_1     T_2     T_3 
+S_0           0       0       0       0       0       0       1       0       0       0 
+S_1           0       0       0       0       0       0       0       1       0       0 
+S_2           0       0       0       0       0       0       0       0       1       0 
+S_3           0       0       0       0       0       0       0       0       0       1 
+L_0           0       0       0       0       0       1       0       0       0       0 
+L_1           0       0       0       0       1       0       0       0       0       0 
+T_0           1       0       0       0       0       0       0       0       0       0 
+T_1           0       1       0       0       0       0       0       0       0       0 
+T_2           0       0       1       0       0       0       0       0       0       0 
+T_3           0       0       0       1       0       0       0       0       0       0 
+
+>> qcminw
+Preparing syndrome lookup table.
+>> qcprint
+
+Name                           FiveQubit                     
+[[N, K, D]]                    [[5, 1, 3]]                   
+Stabilizer generators          Z Z X I X                     
+                               Y I Y X X                     
+                               Y X X Y I                     
+                               Z X I X Z                     
+Logical generators             X X X X X                     
+                               Z I X X I                     
+Pure error generators          I X I I I                     
+                               I I X I I                     
+                               I I I X I                     
+                               I I I I X                     
+
+
+Look up table                  s     L                       
+                               0     I                       
+                               1     I                       
+                               2     I                       
+                               3     Z                       
+                               4     I                       
+                               5     Y                       
+                               6     Z                       
+                               7     Y                       
+                               8     I                       
+                               9     Y                       
+                               10    Y                       
+                               11    Z                       
+                               12    Z                       
+                               13    Z                       
+                               14    Y                       
+                               15    X                       
+xxxxx
+>> 
 ```
 
 # Decoding stabilizer codes
