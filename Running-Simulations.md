@@ -27,6 +27,7 @@
 
 
 ### Identifying a simulation record
+A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`.
 
 ### Description of the physical noise model
 
