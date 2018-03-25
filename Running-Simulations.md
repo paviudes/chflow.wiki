@@ -42,6 +42,8 @@ Besides any type of stabilizer codes, it is also possible to error correct with 
 ### Decoding strategy
 As mentioned in the [section](https://github.com/paviudes/chflow/wiki/Error-correcting-code#decoding-stabilizer-codes) on decoding stabilizer codes, one can choose to employ either the minimum weight (MW) or the maximum likelihood (ML) decoding strategy in `chflow`. The keyword used to specify the type of decoder is `decoder` and it must take one of the values in {`0`,`1`} the first of which denotes an MW decoder and the second, an ML decoder.
 
+In the case of the traditional maximum likelihood decoder, the recovery operation is a Pauli. However, it has been observed that designing recovery operations that are more general than Pauli operators,
+
 ### Measures of logical error
 The metrics to be evaluated on the logical channels and averaged over all syndromes can be specified along with the `metrics` keyword. Multiple [metric names](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength) must be separated by commas. Eg. `metrics infid,dnorm,entropy` refers to computing the Infidelity, Diamond norm and the Von Neumann entropy of all the channels at the logical level and consequently their average.
 
