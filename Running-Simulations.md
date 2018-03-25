@@ -41,7 +41,7 @@ Besides any type of stabilizer codes, it is also possible to error correct with 
 ### Running simulations on Compute Canada servers
 The error correcting simulations can often be intensive since they are tantamount to full density matrix evolution of a n-qubit encoded system. This is especially true when many channels corresponding to different values of the noise parameters (or different samples of the same noise parameters) need to be simulated. In these cases, one can run these simulations on the [Mammouth Parallel and Mammouth Serial](https://wiki.calculquebec.ca/w/Table_summarizing_properties_of_Calcul_Québec_servers) computing servers, using the [bqtools](https://wiki.calculquebec.ca/w/BqTools/en) software. The relevant specifications for bqtools that must be provided in the submission record file are as follows.
 
-| keyword 	| value type 	| corresponding key word in                   	|
+| keyword 	| value type 	| corresponding key word in [bqtools configuration file](https://wiki.calculquebec.ca/w/BqTools/en#Configuration_file)                  |
 |---------	|------------	|---------------------------------------------	|
 | job     	| string     	| "batchName"                                 	|
 | queue   	| string     	| See queue information in "submitOptions"    	|
