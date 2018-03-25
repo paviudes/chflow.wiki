@@ -26,20 +26,21 @@
 | email      	| Email address for notifications on completion of the simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
 
 
-### Identifying a simulation record
+## Identifying a simulation record
 A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`.
 
-### Description of the physical noise model
+## Physical noise model
 A submission can involve the simulation of many physical noise models, all of which are defined in the same form but with different values for the parameters. The type of channel is specified by the keyword `channel` and its value must be one of the names in [the list of channels](https://github.com/paviudes/chflow/wiki/Quantum-channels#defining-a-quantum-channel). 
 The values for the parameters of the noise model are specified in the form of a range, along with the keyword `noiserange`. If there are many parameters, a range for each parameter must be specified. The format for noise range is the same as that required by the [`chcalib` command](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength#calibrate-a-quantum-channel). For several reasons, it is sometimes desirable to scan the noise parameter range in the logscale. This is made possible by specifying a value b, along with the keyword `scale`. When b != 1, the physical noise rate is calculated as b^x where x lies in the noise range. Moreover, the value, N, accompanying the `samples` keyword ensures that a set of N physical channels are generated for every distinct value for the noise parameters.
 
 When a simulation is loaded using `sbload`, the physical noise models are generated and stored in a particular representation, that is specified by the value accompanying the `repr` keyword. By default channels are stored as their [Pauli Liouville matrix](https://github.com/paviudes/chflow/wiki/Quantum-channels#representations-for-quantum-channels). Every distinct value of the noise parameters results in a new quantum channel that is saved to a file in physical/ whose name is formatted as: `<channel name>_<parameter values separated by "_">.npy`.
 
-## Parameters specific to quantum error correction
-### Description of the error correcting code
+## Quantum error correction
+### Describing an error correcting code
 Besides any type of stabilizer codes, it is also possible to error correct with concatenated codes. A [concatenated encoding](https://arxiv.org/abs/quant-ph/9705052) can be thought of as a recursive encoding where a logical qubit is encoded in some physical qubits that are each encoded in a further set of physical qubits. In order to specify a concatenated structure, it suffices to specify two quantities. First, the number of concatenation layers (or levels), which is accompanied by the keyword `levels` and the type of error correcting code used at each level, in the order from the physical until the logical layer. This is specified by a list of [names of error correcting codes](https://github.com/paviudes/chflow/wiki/Error-correcting-code#defining-a-quantum-error-correcting-code) separated by `,` and accompanied by the keyword `ecc`. Eg. the following commands are used to specify a concatenated code that contains a Steane encoding at the physical layer and a 5 qubit encoding at the next two layers: `ecc Steane,FiveQubit,FiveQubit` and `levels 3`.
 
 ### Decoding strategy
+As mentioned in the [section](https://github.com/paviudes/chflow/wiki/Error-correcting-code#decoding-stabilizer-codes) on decoding stabilizer codes, one can choose to employ either the minimum weight (MW) or the maximum likelihood (ML) decoding strategy in `chflow`. The keyword used to specify the type of decoder is `decoder` and it must take one of the values in {`0`,`1`} the first of which denotes an MW decoder and the second, an ML decoder.
 
 ### Measures of logical error
 The metrics to be evaluated on the logical channels and averaged over all syndromes can be specified along with the `metrics` keyword. Multiple [metric names](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength) must be separated by commas. Eg. `metrics infid,dnorm,entropy` refers to computing the Infidelity, Diamond norm and the Von Neumann entropy of all the channels at the logical level and consequently their average.
@@ -50,7 +51,7 @@ While simulating concatenated codes, the number of different syndromes for the c
 
 The number of syndrome samples collected to estimate the average logical error rate can be specified along with the keyword `stats` in the submission record file. 
 
-## Parameters specific to runtime
+## Execution of the algorithm
 The syndrome samples for estimating an average logical error rate can be collected independently, this step could be parallelized by specifying the number of cores, *c1*, to be used for the syndrome sampling procedure. On the whole, every simulation (of a physical channel with distinct physical noise parameters) can in principle be done in parallel since they do not require any interactions between themselves. The number of core-batches,*c2* for this process can also be specified. Hence, the total number of cores used by `chflow` will be *c1* x *c2*. In order to specify *c1* and *c2*, we use the keyword `cores` as: `cores c2,c1`.
 
 ## Running simulations on Compute Canada servers
