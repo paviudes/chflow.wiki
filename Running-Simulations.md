@@ -36,3 +36,6 @@ The values for the parameters of the noise model are specified in the form of a 
 When a simulation is loaded using `sbload`, the physical noise models are generated and stored in a particular representation, that is specified by the value accompanying the `repr` keyword. By default channels are stored as their [Pauli Liouville matrix](https://github.com/paviudes/chflow/wiki/Quantum-channels#representations-for-quantum-channels). Every distnct value of the noise parameters results in a new quantum channel that is saved to a file in physical/ whose name is formatted as: `<channel name>_<parameter values separated by "_">.npy`.
 
 ### Description of the error correcting code
+
+
+### Running simulations on Compute Canada servers
