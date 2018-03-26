@@ -26,7 +26,42 @@ There are a number of parameters that specify a simulation of quantum error corr
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on the completion of simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
 
-For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt). To load a simulation record in `chflow`, we must use the `sbload` command along with the filename containing the submission record.
+For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt). To load a simulation record in `chflow`, we must use the `sbload` command along with the filename containing the submission record. The details of the submission record can be viewed upon invoking the `sbprint` command.
+```python
+Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
+>> sbload sample_local
+Simulation data is available for 0% of the channels.
+Preparing physical channels... 10 (100%) done. 
+>> sbprint
+Time stamp: input
+ Physical channel
+Parameters                     Values                        
+Channel                        dp                            
+Noise range                    [ 1.0  2.0  3.0  4.0  5.0  6.0  7.0  8.0  9.0  10.0].
+Scale of noise rates           0.66                          
+Number of Samples              1                             
+Metrics
+Logical metrics                fidelity                      
+Error correction
+QECC                           FiveQubit X FiveQubit X FiveQubit
+[[N, K, D]]                    [[125, 1, 27]]                
+Levels of concatenation        3                             
+ECC frame                      0                             
+Decoder                        0                             
+Syndrome samples at level 3    1000                          
+Type of syndrome sampling      0                             
+Mammouth
+Host                           local                         
+Job name                       trial                         
+Number of nodes                10                            
+Walltime per node              1                             
+Submission queue               qtest                         
+Usage
+10 nodes will run for a maximum time of 1 hours.
+0.01% of total usage quota will be used up if the simulation runs for the entrie walltime.
+
+>> 
+```
 
 To create a new copy of the loaded submission record, we must use the `submit` command.
 
