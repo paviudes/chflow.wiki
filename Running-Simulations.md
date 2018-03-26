@@ -26,7 +26,9 @@ There are a number of parameters that specify a simulation of quantum error corr
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on the completion of simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
 
-For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt).
+For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt). To load a simulation record in `chflow`, we must use the `sbload` command along with the filename containing the submission record.
+
+To create a new copy of the loaded submission record, we must use the `submit` command.
 
 ## Identifying a simulation record
 A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`. This information is also used to recall the simulation record data
