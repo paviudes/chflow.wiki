@@ -26,6 +26,7 @@ There are a number of parameters that specify a simulation of quantum error corr
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on the completion of simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
 
+### Example
 For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt). To load a simulation record in `chflow`, we must use the `sbload` command along with the filename containing the submission record. The details of the submission record can be viewed upon invoking the `sbprint` command.
 ```python
 Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
