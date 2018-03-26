@@ -1,4 +1,5 @@
 # Parameters that specify a submission record
+There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword` `value`. The keywrods and thier corresponding descriptions are provided in the table below.
 
 | keyword    	| description                                                      	| Optional 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
@@ -25,6 +26,7 @@
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on the completion of simulation. 	| Yes      	| pavithran.sridhar@gmail.com 	|
 
+For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt).
 
 ## Identifying a simulation record
 A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`. This information is also used to recall the simulation record data
