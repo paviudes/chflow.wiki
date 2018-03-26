@@ -86,7 +86,19 @@ The number of syndrome samples collected to estimate the average logical error r
 ## Execution of the algorithm
 The syndrome samples for estimating an average logical error rate can be collected independently, this step could be parallelized by specifying the number of cores, *c1*, to be used for the syndrome sampling procedure. On the whole, every simulation (of a physical channel with distinct physical noise parameters) can in principle be done in parallel since they do not require any interactions between themselves. The number of core-batches,*c2* for this process can also be specified. Hence, the total number of cores used by `chflow` will be *c1* x *c2*. In order to specify *c1* and *c2*, we use the keyword `cores` as: `cores c2,c1`.
 
-## Running simulations on Compute Canada servers
+# Running simulations
+
+## Simulations on a local computer
+The simulations of quantum error correction can be run in two ways. One, on the interactive front end of `chflow`. Second, remotely on a computer. In each of the cases, the submission record file must have the `host` information set to `local` and loaded in `chflow` using the command `sbload`.
+
+### On the interactive front end of `chflow`
+Once the simulation is successfully loaded, it can be run using the `ecc` command, as in the example below.
+
+If logical error rate data from earlier runs is already available, invoking the `ecc` command does not re-run the simulations.
+
+### Remotely run simulations
+
+## Simulations on Compute Canada servers
 The error correcting simulations can often be intensive since they are tantamount to full density matrix evolution of a n-qubit encoded system. This is especially true when many channels corresponding to different values of the noise parameters (or different samples of the same noise parameters) need to be simulated. In these cases, one can run these simulations on the [Mammouth Parallel and Mammouth Serial](https://wiki.calculquebec.ca/w/Table_summarizing_properties_of_Calcul_Québec_servers) computing servers, using the [bqtools](https://wiki.calculquebec.ca/w/BqTools/en) software. The relevant specifications for bqtools that must be provided in the submission record file are as follows.
 
 | keyword 	| value type 	| corresponding key word in [bqtools configuration file](https://wiki.calculquebec.ca/w/BqTools/en#Configuration_file)                  |
