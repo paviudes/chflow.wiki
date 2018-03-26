@@ -46,19 +46,10 @@ Error correction
 QECC                           FiveQubit X FiveQubit X FiveQubit
 [[N, K, D]]                    [[125, 1, 27]]                
 Levels of concatenation        3                             
-ECC frame                      0                             
+ECC frame                      P                             
 Decoder                        0                             
 Syndrome samples at level 3    1000                          
-Type of syndrome sampling      0                             
-Mammouth
-Host                           local                         
-Job name                       trial                         
-Number of nodes                10                            
-Walltime per node              1                             
-Submission queue               qtest                         
-Usage
-10 nodes will run for a maximum time of 1 hours.
-0.01% of total usage quota will be used up if the simulation runs for the entrie walltime.
+Type of syndrome sampling      N                             
 
 >> 
 ```
