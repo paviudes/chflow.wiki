@@ -1,9 +1,9 @@
-# Parameters for a simulation
+# Parameters that specify a submission record
 
 | keyword    	| description                                                      	| Optional 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
 | timestamp  	| Time stamp                                                       	| No       	|                             	|
-| ecc        	| Quantum error correcting code                                    	| No       	|                             	|
+| ecc        	| Names of quantum error correcting codes at each concatenation level   | No       	|                             	|
 | channel    	| Physical noise channel                                           	| No       	|                             	|
 | repr       	| Representation of the quantum channel                            	| Yes      	| process                     	|
 | noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| No       	|                             	|
@@ -27,7 +27,7 @@
 
 
 ## Identifying a simulation record
-A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`.
+A simulation record can be loaded and recalled using its time stamp information. This is denoted along with the keyword `timestamp` in the submission text file. The value given to `timestamp` can technically be any string, however, the date and time are provided in the format `DDMMYYYYHHMMSS`. This information is also used to recall the simulation record data
 
 ## Physical noise model
 A submission can involve the simulation of many physical noise models, all of which are defined in the same form but with different values for the parameters. The type of channel is specified by the keyword `channel` and its value must be one of the names in [the list of channels](https://github.com/paviudes/chflow/wiki/Quantum-channels#defining-a-quantum-channel). 
