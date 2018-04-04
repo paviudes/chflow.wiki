@@ -1,5 +1,5 @@
 
-In this wiki, we will detail the usage of `chflow` with some background information on quantum error correction whenever necessary.
+Welcome to the `chflow` wiki! Here, we will detail the usage of `chflow` with some background information on quantum error correction whenever necessary.
 
 Firstly, we will describe how to install and run this software.
 
