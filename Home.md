@@ -1,1 +1,22 @@
 Welcome to the chflow wiki!
+
+In this wiki, we will detail the usage of `chflow` with some background information on quantum error correction whenever necessary.
+
+Firstly, we will describe how to install and run this software.
+
+The set of all functions in `chflow` can be broadly categorized into
+1. Quantum error correcting codes,
+2. Quantum channels,
+3. Running simulations and
+4. Plotting results.
+Click on a category above to view all the associated functions. In addition to the documentation provided above, one can view command specific usage and description information by invoking the `man` command in `chflow`. The following is an example displaying the usage of `sbload`.
+```python
+10-236-13-3:chflow pavithran$ ./chflow.sh 
+>> man sbload
+	"sbload"
+	Description: Create a new submission of channels to be simulated.
+	Usage
+	load [s1(string)]
+	where s1 either a time stamp specifying a submission or a file containing parameters. If no inputs are given, the user will be prompted on the console.
+xxxxxx
+```
