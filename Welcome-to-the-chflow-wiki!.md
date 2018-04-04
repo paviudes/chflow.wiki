@@ -1,14 +1,14 @@
-Welcome to the chflow wiki!
 
 In this wiki, we will detail the usage of `chflow` with some background information on quantum error correction whenever necessary.
 
 Firstly, we will describe how to install and run this software.
 
 The set of all functions in `chflow` can be broadly categorized into
-1. Quantum error correcting codes,
-2. Quantum channels,
-3. Running simulations and
-4. Plotting results.
+1. [Quantum error correcting codes](https://github.com/paviudes/chflow/wiki/Error-correcting-code),
+2. [Quantum channels](https://github.com/paviudes/chflow/wiki/Quantum-channels),
+3. [Running simulations](https://github.com/paviudes/chflow/wiki/Running-Simulations) and
+4. [Plotting results](https://github.com/paviudes/chflow/wiki/Plotting-results).
+
 Click on a category above to view all the associated functions. In addition to the documentation provided above, one can view command specific usage and description information by invoking the `man` command in `chflow`. The following is an example displaying the usage of `sbload`.
 ```python
 10-236-13-3:chflow pavithran$ ./chflow.sh 
