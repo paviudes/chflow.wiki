@@ -115,8 +115,36 @@ There are two popularly known approximations of a CPTP channel to a Pauli channe
 
 1. Twirling a Pauli channel: In the Pauli Liouville representation and the Chi matrix representation, a Pauli channel corresponds to a diagonal matrix. For a CPTP map expressed in these representation, _twirling_ a quantum channel corresponds to dropping the off-diagonal entries. In `chflow`, one can obtain the twirled version of a quantum channel using the `chtwirl` command.
 
-
+```python
+>> chan rtz 0.4
+Note: the current channel is in the "krauss" representation.
+>> chprint
+Krauss representation
+E_1
+[[ 0.309-0.951j  0.000+0.j   ]
+ [ 0.000+0.j     0.309+0.951j]]
+xxxxxx
+>> chtwirl
+Twirled channel
+	E(R) = 0.0954915 R + 2.77556e-17 X R X + -2.77556e-17 Y R Y + 0.904508 Z R Z.
+```
 
 2. Honest Pauli approximation: One of the drawbacks of a Twirling a quantum channel is that it necessarily yields a better quantum channel, i.e, one with a larger Fidelity (or a smaller value of any noise strength measure). Hence, the twirled channel might not be useful in providing upper bounds to error strength (both at the physical as well as the [logical level](https://www.nature.com/articles/srep14670)). An alternate Pauli approximation of a CPTP, that is designed to yield a Pauli channel with a higher noise strength (as per the Trace norm metric) is called the _honest Pauli approximation_. It is defined in terms of an optimization problem with semidefinite constraints. See [this article](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.87.012324) for details. The honest Pauli approximation of a CPTP map can be computed in `chflow` using the `chpa` command.
+
+```python
+>> chan rtz 0.4
+Note: the current channel is in the "krauss" representation.
+>> chpa
+Optimization terminated successfully.    (Exit mode 0)
+            Current function value: 0.0465489388238
+            Iterations: 20
+            Function evaluations: 91
+            Gradient evaluations: 18
+  	Optimization completed successfully in 2 seconds.
+Honest Pauli Approximation
+	E(R) = 0.0489426 R + 9.20321e-07 X R X + 9.2032e-07 Y R Y + 0.951056 Z R Z,
+	and it has a diamond distance of 0.0465489 from the original channel.
+>> 
+```
 
 Note: The Honest Pauli approximation, though can be used to provide upper bounds on the logical fault rate, these are often found to be extremely loose. See [this article](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.040502) for more details.
