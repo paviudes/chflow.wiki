@@ -16,7 +16,7 @@ Every curve in this plot corresponds to a particular physical noise rate and the
 ### Performance plots
 Another way to visualize the simulation data is to analyze the logical fault rate of the error correcting scheme as a function of the physical noise strength. To reduce clutter, we will choose to do this in a separate plot for every concatenation level. Such plots can be produced using the `lplot` and `lplot2d` commands. The former can be used to study the variation of the logical error rate with respect to one parameter of the channel, producing a plot for every concatenation level as in the following example for level-2.
 
-<img src="https://github.com/paviudes/chflow/blob/master/docs/lplot.jpg" width="48">
+![lplot](https://github.com/paviudes/chflow/blob/master/docs/lplot.jpg)
 
 The usage of the `lplot` command is: `lplot <physical metric> <logical metric>`. Here, the physical noise metric can either be one of the [independent parameters](https://github.com/paviudes/chflow/wiki/Quantum-channels) of the channel which can be specified by the index of that parameter or one of the [predefined metrics](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength).
 
