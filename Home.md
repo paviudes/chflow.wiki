@@ -1,5 +1,5 @@
 
-Welcome to the `chflow` wiki! Here, we will detail the features of `chflow`.
+Welcome to the `chflow` wiki! Here, we will provide a detail documentation on the various functionalities in `chflow`.
 
 ## Downloading and installing
 The latest version of `chflow` can be obtained by either [cloning this github repository](https://help.github.com/articles/cloning-a-repository/) or directly downloading the source zip file by following the ![clone](https://github.com/paviudes/chflow/blob/master/docs/clone.jpg) link in the home page.
