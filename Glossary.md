@@ -6,13 +6,13 @@
 | lplot     	| https://github.com/paviudes/chflow/wiki/Plotting-results#plotting-results                               	|
 | threshold 	|                                                                                                         	|
 | exit      	|                                                                                                         	|
-| chtwirl   	|                                                                                                         	|
+| chtwirl   	| https://github.com/paviudes/chflow/wiki/Quantum-channels#approximations-to-a-pauli-channel                                                                                                        	|
 | qcprint   	|                                                                                                         	|
 | submit    	| https://github.com/paviudes/chflow/wiki/Running-Simulations#parameters-that-specify-a-submission-record 	|
 | chprint   	|                                                                                                         	|
 | tplot     	|                                                                                                         	|
 | chmetrics 	|                                                                                                         	|
-| chpa      	|                                                                                                         	|
+| chpa      	| https://github.com/paviudes/chflow/wiki/Quantum-channels#approximations-to-a-pauli-channel                                                                                                        	|
 | ecc       	|                                                                                                         	|
 | chan      	| https://github.com/paviudes/chflow/wiki/Quantum-channels#defining-a-quantum-channel                     	|
 | metrics   	|                                                                                                         	|
