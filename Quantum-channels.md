@@ -22,7 +22,6 @@ There are a number of predefined quantum channels that can be recalled using the
 | `rand`                    	| Random CPTP map                                           	| 2                    	|
 
 The `chan` command can be used to recall any of the predefined channels in the following way: `chan <name> <parameter values separated by commas>`. A few examples are shown in the figure below.
-![Predefined channels in chflow](https://github.com/paviudes/chflow/blob/master/docs/chandefs.jpg)
 
 ```python
 Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
@@ -107,7 +106,7 @@ Check `man chrep` for details.
 
 # Approximations to a Pauli channel
 
-In several situations it is desirable to have noise processes as CPTP maps whose Krauss operators are Pauli matrices. A key advantage is that Pauli errors either commute or anti-commute with every stabilizer, so they can be corrected exactly. Besides, Pauli errors are also easy to analyze -- the [various definitions to measure the strength of noise](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength) coincide and simulate, due to the Gottesman Knill theorem.
+In several situations, it is desirable to have noise processes as CPTP maps whose Krauss operators are Pauli matrices. A key advantage is that Pauli errors either commute or anti-commute with every stabilizer, so they can be corrected exactly. Besides, Pauli errors are also easy to analyze -- the [various definitions to measure the strength of noise](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength) coincide and simulate, due to the Gottesman Knill theorem.
 
 There are two popularly known approximations of a CPTP channel to a Pauli channel. These approximations are designed in a manner that the resulting Pauli channel is close to the original CPTP map under some measure of the noise strength.
 
