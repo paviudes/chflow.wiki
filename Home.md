@@ -13,7 +13,7 @@ First, let us see how to install and run this software. The following dependenci
 | CVXOPT       	| 1.1.9               	| http://cvxopt.org/install/index.html        	|
 | Cython       	| 0.25.2              	| https://docs.anaconda.com/anaconda/install/ 	|
 
-The set of all functions in `chflow` can be broadly categorized into
+The set of all functions in `chflow` can be broadly categorized into those that deal with
 1. [Quantum error correcting codes](https://github.com/paviudes/chflow/wiki/Error-correcting-code),
 2. [Quantum channels](https://github.com/paviudes/chflow/wiki/Quantum-channels),
 3. [Running simulations](https://github.com/paviudes/chflow/wiki/Running-Simulations) and
