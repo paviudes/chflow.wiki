@@ -20,7 +20,7 @@
 | chrep     	| https://github.com/paviudes/chflow/wiki/Quantum-channels#representations-for-quantum-channels           	|
 | sbsave    	|                                                                                                         	|
 | qcode     	|                                                                                                         	|
-| qcminw    	|                                                                                                         	|
+| qcminw    	| https://github.com/paviudes/chflow/wiki/Error-correcting-code#decoding-stabilizer-codes                                                                                                        	|
 | sbmerge   	|                                                                                                         	|
 | collect   	|                                                                                                         	|
 | sbprint   	|                                                                                                         	|
