@@ -19,7 +19,7 @@
 | chval     	|                                                                                                         	|
 | chrep     	| https://github.com/paviudes/chflow/wiki/Quantum-channels#representations-for-quantum-channels           	|
 | sbsave    	|                                                                                                         	|
-| qcode     	|                                                                                                         	|
+| qcode     	| https://github.com/paviudes/chflow/wiki/Error-correcting-code#complete-description-of-a-stabilizer-code                                                                                                        	|
 | qcminw    	| https://github.com/paviudes/chflow/wiki/Error-correcting-code#decoding-stabilizer-codes                                                                                                        	|
 | sbmerge   	|                                                                                                         	|
 | collect   	|                                                                                                         	|
