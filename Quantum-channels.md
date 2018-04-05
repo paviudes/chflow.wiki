@@ -66,8 +66,6 @@ Refer to the document [channelreps.pdf](https://github.com/paviudes/chflow/blob/
 
 `chrep <oldrep> <newrep>`.
 
-![Screenshot of chflow interface with the chrep command line.](https://github.com/paviudes/chflow/blob/master/docs/chreps_screen.jpg)
-
 ```python
 Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
 >> chan rand 0.2,1
