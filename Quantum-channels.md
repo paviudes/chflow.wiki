@@ -105,5 +105,8 @@ Chi representation
 xxxxxx
 >> 
 ```
-
 Check `man chrep` for details.
+
+# Approximations to a Pauli channel
+
+In several situations it is desirable to have noise processes as CPTP maps whose Krauss operators are Pauli matrices. A key advantage is that Pauli errors either commute or anti-commute with every stabilizer, so they can be corrected exactly. Besides, Pauli errors are also easy to analyze -- the [various definitions to measure the strength of noise](https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength) coincide and simulate, due to the Gottesman Knill theorem.
