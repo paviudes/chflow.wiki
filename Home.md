@@ -27,6 +27,6 @@ Click on a category above to view all the associated functions with some backgro
 	Description: Create a new submission of channels to be simulated.
 	Usage
 	load [s1(string)]
-	where s1 either a time stamp specifying a submission or a file containing parameters. If no inputs are given, the user will be prompted on the console.
+	where s1 is either a time stamp specifying a submission or a file containing parameters. If no inputs are given, the user will be prompted on the console.
 xxxxxx
 ```
