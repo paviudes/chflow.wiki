@@ -1,1 +1,30 @@
-G
+| compare   	|                                                                                                         	|
+|-----------	|---------------------------------------------------------------------------------------------------------	|
+| chcalib   	| https://github.com/paviudes/chflow/wiki/Measures-of-noise-strength#calibrate-a-quantum-channel          	|
+| chsave    	| https://github.com/paviudes/chflow/wiki/Quantum-channels#user-defined-channels                          	|
+| lplot2d   	| https://github.com/paviudes/chflow/wiki/Plotting-results#plotting-results                               	|
+| lplot     	| https://github.com/paviudes/chflow/wiki/Plotting-results#plotting-results                               	|
+| threshold 	|                                                                                                         	|
+| exit      	|                                                                                                         	|
+| chtwirl   	|                                                                                                         	|
+| qcprint   	|                                                                                                         	|
+| submit    	| https://github.com/paviudes/chflow/wiki/Running-Simulations#parameters-that-specify-a-submission-record 	|
+| chprint   	|                                                                                                         	|
+| tplot     	|                                                                                                         	|
+| chmetrics 	|                                                                                                         	|
+| chpa      	|                                                                                                         	|
+| ecc       	|                                                                                                         	|
+| chan      	| https://github.com/paviudes/chflow/wiki/Quantum-channels#defining-a-quantum-channel                     	|
+| metrics   	|                                                                                                         	|
+| chval     	|                                                                                                         	|
+| chrep     	| https://github.com/paviudes/chflow/wiki/Quantum-channels#representations-for-quantum-channels           	|
+| sbsave    	|                                                                                                         	|
+| qcode     	|                                                                                                         	|
+| qcminw    	|                                                                                                         	|
+| sbmerge   	|                                                                                                         	|
+| collect   	|                                                                                                         	|
+| sbprint   	|                                                                                                         	|
+| qcbasis   	|                                                                                                         	|
+| clean     	|                                                                                                         	|
+| sbload    	|                                                                                                         	|
+| man       	|                                                                                                         	|
