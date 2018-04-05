@@ -13,13 +13,17 @@ First, let us see how to install and run this software. The following dependenci
 | CVXOPT       	| 1.1.9               	| http://cvxopt.org/install/index.html        	|
 | Cython       	| 0.25.2              	| https://docs.anaconda.com/anaconda/install/ 	|
 
+## Functions in `chflow`
 The set of all functions in `chflow` can be broadly categorized into those that deal with
 1. [Quantum error correcting codes](https://github.com/paviudes/chflow/wiki/Error-correcting-code),
 2. [Quantum channels](https://github.com/paviudes/chflow/wiki/Quantum-channels),
 3. [Running simulations](https://github.com/paviudes/chflow/wiki/Running-Simulations) and
 4. [Plotting results](https://github.com/paviudes/chflow/wiki/Plotting-results).
 
-Click on a category above to view all the associated functions with some background information on quantum error correction whenever necessary. In addition to the documentation provided above, one can view command specific usage and description information by invoking the `man` command in `chflow`. The following is an example displaying the usage of `sbload`.
+Click on a category above to view all the associated functions with some background information on quantum error correction whenever necessary.
+
+## Getting help within `chflow`
+In addition to the documentation provided above, one can view command specific usage and description information by invoking the `man` command in `chflow`. The following is an example displaying the usage of `sbload`.
 ```python
 10-236-13-3:chflow pavithran$ ./chflow.sh 
 >> man sbload
