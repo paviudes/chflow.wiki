@@ -40,7 +40,7 @@ The best one can deduce from the syndrome **s(E)** about E is that it must be of
 [T_i, S_j] = 0 for all 1 <= i, j <= n-k such that i != j.
 {T_i, S_j} = 0 for all 1 <= i <= n-k.
 ```
-The generators {`T_1`, `T_2`, ..., `T_(n-k)`} are often referred to as _Pure Errors_ and they generate an abelian subgroup of the Pauli group. Now, `T` can be expressed as `T = F_1 . F_2 . F_3 ... F_(n-k)` where `F_i = T_i` whenever the i-th bit of **s(E)** is 1 and I otherwise.
+The generators {`T_1`, `T_2`, ..., `T_(n-k)`} are often referred to as [_Pure Errors_](https://dl.acm.org/citation.cfm?id=2012092) and they generate an abelian subgroup of the Pauli group. Now, `T` can be expressed as `T = F_1 . F_2 . F_3 ... F_(n-k)` where `F_i = T_i` whenever the i-th bit of **s(E)** is 1 and I otherwise.
 
 With that said, it is easy to see that the syndrome cannot uniquely specify an error. Consider an operator that commutes with all the stabilizer generators (and hence the entire stabilizer group) but is not a stabilizer. Mathematically, such operators belong to the set _N(S)\S_ where _N(S)_ is the normalizer of the stabilizer subgroup in the Pauli group. Errors in this set cannot be detected, however, they affect the encoded states in a non-trivial manner. The smallest weight of an element in this set is the distance of the stabilizer code.
 
