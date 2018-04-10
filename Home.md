@@ -1,17 +1,4 @@
-
 Welcome to the `chflow` wiki! Here, we will provide a detail documentation on the various functionalities in `chflow`.
-
-## Downloading and installing
-The latest version of `chflow` can be obtained by either [cloning this github repository](https://help.github.com/articles/cloning-a-repository/) or directly downloading the source zip file by following the ![clone](https://github.com/paviudes/chflow/blob/master/docs/clone.jpg) link in the home page.
-First, let us see how to install and run this software. The following dependencies, along with their recommended versions desirable for the smooth compiling and execution of `chflow`.
-
-| Software     	| Recommended version 	| Reference                                   	|
-|--------------	|---------------------	|---------------------------------------------	|
-| Python       	| 2.7                 	| https://www.python.org/downloads/           	|
-| NumPy, SciPy 	| 1.1.0               	| https://www.scipy.org/install.html          	|
-| PICOS        	| 1.1.2               	| http://picos.zib.de/intro.html#installation 	|
-| CVXOPT       	| 1.1.9               	| http://cvxopt.org/install/index.html        	|
-| Cython       	| 0.25.2              	| https://docs.anaconda.com/anaconda/install/ 	|
 
 ## Functions in `chflow`
 The set of all functions in `chflow` can be broadly categorized into those that deal with
