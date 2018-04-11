@@ -1,5 +1,4 @@
-Welcome to the `chflow` wiki! Here, we will provide a detail documentation on the various functionalities in `chflow`.
-
+Welcome to the `chflow` wiki! Here, we will provide a detail documentation on the various functionalities in `chflow`. To launch the front end of `chflow`, run the shell executable [chflow.sh](https://github.com/paviudes/chflow/blob/master/chflow.sh).
 ## Functions in `chflow`
 The set of all functions in `chflow` can be broadly categorized into those that deal with
 1. [Quantum error correcting codes](https://github.com/paviudes/chflow/wiki/Error-correcting-code),
