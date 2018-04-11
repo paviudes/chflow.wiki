@@ -1,7 +1,7 @@
 # Defining a quantum channel
 Quantum channels can be defined and recalled in `chflow`. 
 ## Predefined channels
-There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [channeldefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/channeldefs.pdf).
+There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [cdefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/cdefs.pdf).
 
 | Name                    	| Description                                               	| Number of parameters 	|
 |-------------------------	|-----------------------------------------------------------	|----------------------	|
@@ -61,7 +61,7 @@ We will consider quantum channels that can be described by completely positive t
 4. Chi Matrix (`chi`)
 5. Stinespring dilation (`stine`)
 
-Refer to the document [channelreps.pdf](https://github.com/paviudes/chflow/blob/master/docs/channelreps.pdf) for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
+Refer to the document [creps.pdf](https://github.com/paviudes/chflow/blob/master/docs/creps.pdf) for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
 
 `chrep <oldrep> <newrep>`.
 
