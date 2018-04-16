@@ -1,4 +1,4 @@
-[![chcalib](https://img.shields.io/badge/Python-2.7-Green.svg)](https://github.com/paviudes/chflow/wiki/Glossary)
+[![chcalib](https://img.shields.io/badge/chcalib-Green.svg)](https://github.com/paviudes/chflow/wiki/Glossary)
 
 Several measures for noise strength have been defined in chflow. The below table summarizes the names and descriptions of the noise metrics.
 
