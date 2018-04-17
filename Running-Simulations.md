@@ -1,17 +1,17 @@
 # Parameters that specify a submission record
 There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword value`. Basic keywrods and thier corresponding descriptions are provided in the table below.
 
-| keyword    	| description                                                      	| Optional 	| Default                     	|
+| keyword    	| description                                                      	| Mandatory 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
-| ecc        	| Names of quantum error correcting codes at each concatenation level   | No       	|                             	|
-| channel    	| Physical noise channel                                           	| No       	|                             	|
-| repr       	| Representation of the quantum channel                            	| Yes      	| process                     	|
-| noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| No       	|                             	|
-| scale      	| Scale of the noise range.                                        	| Yes      	| 1                           	|
-| samples    	| Number of samples of the physical noise model.                   	| Yes      	| 1                           	|
-| stats      	| Number of syndromes to be sampled at top level                   	| Yes      	| 1000                        	|
-| metrics    	| Metrics to be computed on the logical channels.                  	| Yes      	| fidelity                    	|
-| outdir     	| Output directory                                                 	| No       	|                             	|
+| ecc        	| Names of quantum error correcting codes at each concatenation level   | YES       	|                             	|
+| channel    	| Physical noise channel                                           	| YES       	|                             	|
+| repr       	| Representation of the quantum channel                            	| NO      	| process                     	|
+| noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| YES       	|                             	|
+| scale      	| Scale of the noise range.                                        	| NO      	| 1                           	|
+| samples    	| Number of samples of the physical noise model.                   	| NO      	| 1                           	|
+| stats      	| Number of syndromes to be sampled at top level                   	| NO      	| 1000                        	|
+| metrics    	| Metrics to be computed on the logical channels.                  	| NO      	| fidelity                    	|
+| outdir     	| Directory containing the simulation outputs.                          | YES       	|                             	|
 ### Example
 For a sample submission record file, see [inputs/sample_local.txt](https://github.com/paviudes/chflow/blob/master/input/sample_local.txt). To load a simulation record in `chflow`, we must use the `sbload` command along with the filename containing the submission record. The details of the submission record can be viewed upon invoking the `sbprint` command.
 ```python
