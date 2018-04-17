@@ -3,7 +3,6 @@ There are a number of parameters that specify a simulation of quantum error corr
 
 | keyword    	| description                                                      	| Optional 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
-| timestamp  	| Time stamp                                                       	| No       	|                             	|
 | ecc        	| Names of quantum error correcting codes at each concatenation level   | No       	|                             	|
 | channel    	| Physical noise channel                                           	| No       	|                             	|
 | repr       	| Representation of the quantum channel                            	| Yes      	| process                     	|
