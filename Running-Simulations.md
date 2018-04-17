@@ -5,7 +5,6 @@ There are a number of parameters that specify a simulation of quantum error corr
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
 | ecc        	| Names of quantum error correcting codes at each concatenation level   | YES       	|                             	|
 | channel    	| Physical noise channel                                           	| YES       	|                             	|
-| repr       	| Representation of the quantum channel                            	| NO      	| process                     	|
 | noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| YES       	|                             	|
 | scale      	| Scale of the noise range.                                        	| NO      	| 1                           	|
 | samples    	| Number of samples of the physical noise model.                   	| NO      	| 1                           	|
