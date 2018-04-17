@@ -1,5 +1,5 @@
 # Parameters that specify a submission record
-There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword` `value`. The keywrods and thier corresponding descriptions are provided in the table below.
+There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword` `value`. Basic keywrods and thier corresponding descriptions are provided in the table below.
 
 | keyword    	| description                                                      	| Optional 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
@@ -10,16 +10,8 @@ There are a number of parameters that specify a simulation of quantum error corr
 | noiserange 	| Noise rate exponents. The actual noise rate is (scale)^exponent. 	| No       	|                             	|
 | scale      	| Scale of the noise range.                                        	| Yes      	| 1                           	|
 | samples    	| Number of samples of the physical noise model.                   	| Yes      	| 1                           	|
-| decoder    	| Type of decoding strategy to be used.                            	| Yes      	| 0                           	|
-| frame      	| Logical frame for error correction                               	| Yes      	| P                           	|
 | stats      	| Number of syndromes to be sampled at top level                   	| Yes      	| 1000                        	|
-| importance 	| Method of syndrome sampling.      	                                | Yes      	| N                           	|
 | metrics    	| Metrics to be computed on the logical channels.                  	| Yes      	| fidelity                    	|
-| cores      	| Load distribution on cores                                       	| Yes      	| 1,1                         	|
-| host       	| Name of the host computer                                        	| Yes      	| local                       	|
-| job        	| Simulation batch name.                                           	| Yes      	| noname                      	|
-| wall       	| Maximum wall time for the simulation.                            	| No       	|                             	|
-| queue      	| Submission queue on the Mammouth parallel and serial          	| Yes      	| qwork                       	|
 | outdir     	| Output directory                                                 	| No       	|                             	|
 | email      	| Email address for notifications on the completion of simulation. 	| Yes      	| X 	|
 
