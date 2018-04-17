@@ -1,5 +1,5 @@
 # Parameters that specify a submission record
-There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword` `value`. Basic keywrods and thier corresponding descriptions are provided in the table below.
+There are a number of parameters that specify a simulation of quantum error correction. These parameters are collectively provided in a text file placed in the [inputs/](https://github.com/paviudes/chflow/tree/master/input) folder. As usual, lines starting with `#` in the input file are ignored by `chflow`. Every parameter specification is presented in a new line in the format: `keyword value`. Basic keywrods and thier corresponding descriptions are provided in the table below.
 
 | keyword    	| description                                                      	| Optional 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
