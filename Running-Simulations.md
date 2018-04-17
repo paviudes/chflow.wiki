@@ -3,12 +3,12 @@ There are a number of parameters that specify a simulation of quantum error corr
 
 | keyword    	| description                                                      	| Mandatory 	| Default                     	|
 |------------	|------------------------------------------------------------------	|----------	|-----------------------------	|
-| ecc        	| Names of quantum error correcting codes at each concatenation level   | YES       	|                             	|
-| channel    	| Physical noise channel                                           	| YES       	|                             	|
+| ecc        	| Names of quantum error correcting codes at each concatenation level.   | YES       	|                             	|
+| channel    	| Physical noise model.                                           	| YES       	|                             	|
 | noiserange 	| Range of values to be scanned for noise rates.                   	| YES       	|                             	|
 | scale      	| Scale on which the noise rates are scanned. The actual noise rate is (scale)^noiserange.                                        	| NO      	| 1                           	|
 | samples    	| Number of samples of the physical noise model.                   	| NO      	| 1                           	|
-| stats      	| Number of syndromes to be sampled at top level                   	| NO      	| 1000                        	|
+| stats      	| Number of syndromes to be sampled at top level.                   	| NO      	| 1000                        	|
 | metrics    	| Metrics to be computed on the logical channels.                  	| NO      	| fidelity                    	|
 | outdir     	| Directory containing the simulation outputs.                          | YES       	|                             	|
 ### Example
