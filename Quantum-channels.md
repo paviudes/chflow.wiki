@@ -2,7 +2,6 @@ Arbitray precision control of quantum systems is quite a difficult task. A quant
 
 While studying errors on a quantum state with many physical qubits, eg. encoded states, we will assume that each of the constituent physical qubits are affected by the same noise process. This type of noise is termed as _independent and identically distributed (i.i.d)_ a term borrowed from classical terminology.
 # Defining a quantum channel
-Quantum channels can be defined and recalled in `chflow`. 
 ## Predefined channels
 There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [cdefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/cdefs.pdf).
 
