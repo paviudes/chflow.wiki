@@ -53,9 +53,17 @@ xxxxxx
 
 In addition to the predefined set of channels, it is also possible to define new quantum channels by specifying it in one of the representations. There are two formats to define a quantum channel.
 1. An explicit specification of the channel representation in numeric form. The associated description must be stored in a file (numpy formatted file: `.npy` or a text file) along with the representation being used. When unspecified, the default representation for quantum channels is the Pauli Liouville representation. The definition can then be recalled in `chflow` as: `chan <file name>` where file name must include its extension.
-2. A symbolic form of the channel representation, an array containing numbers as well as variables or python interpretable expressions of variables. In this case, the list of variables must be provided at first, in the same order as the list of parameters to be input while recalling the channel definition using `chan` (as in the figure above). Here again, the channel description must be contained in a text file, first specifying the variable symbols with the `vars` keyword, as: `vars <v1> <v2> <v3> ...` where `<v1>`, `<v2>`, ... must be replaced by variable symbols. The following lines should contain the array elements, each row spanning a new line and each column entry separated by a space. An example of a text file used to define a quantum channel that performs the Clifford operations S and H with probabilities p and q respectively (see Section 2 of channeldefs.pdf for details), in its process matrix representation is shown in the figure below.
-![The above file can also be found in examples/stoqHS.txt](https://github.com/paviudes/chflow/blob/master/docs/filechandef.jpg)
-The above file can also be found in [examples/stoqHS.txt](https://github.com/paviudes/chflow/blob/master/examples/stoqHS.txt) Finally, the above quantum channel can be recalled in `chflow` by: `chan ./../examples/stoqHS.txt 0.1,0.3`.
+2. A symbolic form of the channel representation, an array containing numbers as well as variables or python interpretable expressions of variables. In this case, the list of variables must be provided at first, in the same order as the list of parameters to be input while recalling the channel definition using `chan` (as in the figure above). Here again, the channel description must be contained in a text file, first specifying the variable symbols with the `vars` keyword, as: `vars <v1> <v2> <v3> ...` where `<v1>`, `<v2>`, ... must be replaced by variable symbols. The following lines should contain the array elements, each row spanning a new line and each column entry separated by a space. An example of a text file used to define a quantum channel that performs the Clifford operations S and H with probabilities p and q respectively (see Section 2 of channeldefs.pdf for details), in its process matrix representation is shown below.
+```text
+# user defined quantum channel
+# applies S and H with probabilities p and q respectively
+vars p q
+1 0 0 0
+0 1-p-q p q
+0 -p 1-p-2*q 0
+0 q 0 1-q
+```
+Finally, the above quantum channel can be recalled in `chflow` by: `chan <file name with relative path> <value for p>,<value for q>`.
 
 # Representations for quantum channels
 We will consider quantum channels that can be described by completely positive trace preserving (CPTP) maps. A single qubit CPTP map can be represented in one of the following representations.
