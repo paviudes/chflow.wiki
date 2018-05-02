@@ -1,12 +1,13 @@
 Arbitray precision control of quantum systems is quite a difficult task. A quantum system constantly interacts with its environment. While assuming that the system and its environment together form a closed quantum system, thier dynamics can be modelled by unitary operators. Our ignorance of the state of the enviornment is mathematically equivalent to performing a partial trace over the subspace of the closed system that belongs to the environment. Consequently, the result of the unitary dynamics and partial trace corresponds to a [_completely positive trace preserving (CPTP) map_](https://www.sciencedirect.com/science/article/pii/0024379575900750). The type of noise processes studied in `chflow` include all CPTP maps at the level of a physical qubit. In the [table](https://github.com/paviudes/chflow/wiki/Quantum-channels#predefined-channels) below, we have listed some of the commonly known noise processes and how they can be recalled within `chflow`.
 
 While studying errors on a quantum state with many physical qubits, eg. encoded states, we will assume that each of the constituent physical qubits are affected by the same noise process. This type of noise is termed as _independent and identically distributed (i.i.d)_ a term borrowed from classical terminology.
-# Defining a quantum channel
-## Predefined channels
-There are a number of predefined quantum channels that can be recalled using their corresponding names. The table below provides the names and their associated channel descriptions. The Krauss operators for the list of channels below are detailed in [cdefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/cdefs.pdf).
 
-| Name                    	| Description                                               	| Number of parameters 	|
-|-------------------------	|-----------------------------------------------------------	|----------------------	|
+## Defining a quantum channel
+### Predefined channels
+Definitions for several noise prcesses have been preloaded in `chflow` and they can be recalled using their corresponding names. The table below provides these names. The most popular representation for quantum noise processes is called the Krauss representation. The document [cdefs.pdf](https://github.com/paviudes/chflow/blob/master/docs/cdefs.pdf) contains the Krauss representations for the predefined noise processes in the table below.
+
+| Name                    		| Description                                               	| Number of parameters 	|
+|-------------------------------|---------------------------------------------------------------|----------------------	|
 | `ad`                      	| Amplitude dampling channel                                	| 1                    	|
 | `bp`                      	| Bit flip channel                                          	| 1                    	|
 | `pd`                      	| Dephasing channel                                         	| 2                    	|
@@ -16,8 +17,8 @@ There are a number of predefined quantum channels that can be recalled using the
 | `gdtx`                    	| Generalized damping channel with time scales              	| 1                    	|
 | `dp`                      	| Depolarizing channel                                      	| 1                    	|
 | `pauli`                   	| Generic Pauli channel                                     	| 3                    	|
-| `rtx`,`rty`,`rtz`             	| Fixed angle rotations about X, Y and Z axis respectively  	| 1                    	|
-| `rtxpert`,`rtypert`,`rtzpert` 	| Random angle rotations about X, Y and Z axis respectively 	| 1                    	|
+| `rtx`,`rty`,`rtz`             | Fixed angle rotations about X, Y and Z axis respectively  	| 1                    	|
+| `rtxpert`,`rtypert`,`rtzpert` | Random angle rotations about X, Y and Z axis respectively 	| 1                    	|
 | `rtnp`                    	| Rotations about a non-Pauli axis                          	| 3                    	|
 | `strtz`                   	| Stochastic rotation about Z-axis                          	| 2                    	|
 | `pl`                      	| Photon loss channel                                       	| 2                    	|
@@ -47,7 +48,8 @@ xxxxxx
 >> 
 ```
 ***
-## User defined channels
+
+### User defined channels
 
 In addition to the predefined set of channels, it is also possible to define new quantum channels by specifying it in one of the representations. There are two formats to define a quantum channel.
 1. An explicit specification of the channel representation in numeric form. The associated description must be stored in a file (numpy formatted file: `.npy` or a text file) along with the representation being used. When unspecified, the default representation for quantum channels is the Pauli Liouville representation. The definition can then be recalled in `chflow` as: `chan <file name>` where file name must include its extension.
