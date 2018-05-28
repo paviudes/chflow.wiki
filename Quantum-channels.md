@@ -10,8 +10,8 @@ Definitions for several noise prcesses have been preloaded in `chflow` and they 
 |-------------------------------|---------------------------------------------------------------|----------------------	|
 | `ad`                      	| Amplitude dampling channel                                	| 1                    	|
 | `bp`                      	| Bit flip channel                                          	| 1                    	|
-| `pd`                      	| Dephasing channel                                         	| 2                    	|
-| `bpf`                     	| Bit-Phase flip channel                                    	| 2                    	|
+| `pd`                      	| Dephasing channel                                         	| 1                    	|
+| `bpf`                     	| Bit-Phase flip channel                                    	| 1                    	|
 | `gd`                      	| Generalized damping channel                               	| 3                    	|
 | `gdt`                     	| Generalized time dependent damping channel                	| 1                    	|
 | `gdtx`                    	| Generalized damping channel with time scales              	| 1                    	|
