@@ -8,7 +8,7 @@ Definitions for several noise prcesses have been preloaded in `chflow` and they 
 
 | Name                    		| Description                                               	| Number of parameters 	|
 |-------------------------------|---------------------------------------------------------------|----------------------	|
-| `ad`                      	| Amplitude dampling channel                                	| 1                    	|
+| `ad`                      	| Amplitude damping channel                                	| 1                    	|
 | `bp`                      	| Bit flip channel                                          	| 1                    	|
 | `pd`                      	| Dephasing channel                                         	| 1                    	|
 | `bpf`                     	| Bit-Phase flip channel                                    	| 1                    	|
