@@ -75,7 +75,7 @@ We will consider quantum channels that can be described by completely positive t
 
 Refer to the document [creps.pdf](https://github.com/paviudes/chflow/blob/master/docs/creps.pdf) for definitions of the above representations. In chflow, when a channel is defined using the `chan` command, it is stored in the Krauss representation. The storage representation can be altered using the `chrep` command. In order to alter the representation from `<oldrep>` to `<newrep>`, use the command
 
-`chrep <oldrep> <newrep>`.
+`chrep <newrep>`.
 
 ```python
 Pavithrans-MacBook-Pro:chflow pavithran$ ./chflow.sh 
